@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<!-- saved from url=(0054)file:///Users/jayalakshmi/Downloads/preview%20(1).html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Upper Room Ministry Hub</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./Version 2_files/css2" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f7f8fc;
+    color:#0f1f4d;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+.container{
+    width:92%;
+    max-width:1600px;
+    margin:auto;
+}
+
+.topbar{
+    background:#002b73;
+    color:#fff;
+    font-size:13px;
+    padding:10px 0;
+}
+
+.topbar .wrap{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.top-right{
+    display:flex;
+    gap:24px;
+    align-items:center;
+}
+
+.navbar{
+    background:#fff;
+    border-bottom:1px solid #e6e8ef;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.nav-wrap{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:92px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.logo-mark{
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    background:#fff;
+    border:2px solid #f2c16d;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#f2a027;
+    font-size:28px;
+    font-weight:700;
+}
+
+.logo-text h2{
+    font-size:28px;
+    line-height:1;
+    font-weight:700;
+}
+
+.logo-text span{
+    font-size:12px;
+    letter-spacing:3px;
+    color:#56617a;
+}
+
+.nav-links{
+    display:flex;
+    gap:34px;
+    font-weight:500;
+    color:#15295f;
+}
+
+.nav-actions{
+    display:flex;
+    gap:14px;
+    align-items:center;
+}
+
+.btn{
+    padding:13px 24px;
+    border-radius:12px;
+    border:none;
+    cursor:pointer;
+    font-weight:600;
+    transition:.25s;
+}
+
+.btn-outline{
+    background:#fff;
+    border:1px solid #d6dbe8;
+}
+
+.btn-primary{
+    background:#00348b;
+    color:#fff;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+.hero{
+    padding:34px 0 22px;
+}
+
+.hero-grid{
+    display:grid;
+    grid-template-columns:1fr 1.2fr;
+    gap:34px;
+    align-items:center;
+}
+
+.hero-left h1{
+    font-size:78px;
+    line-height:1.05;
+    margin-bottom:18px;
+}
+
+.script{
+    font-size:44px;
+    color:#e4861d;
+    font-family:cursive;
+    margin-bottom:26px;
+}
+
+.hero-left p{
+    color:#4d5878;
+    font-size:20px;
+    line-height:1.8;
+    max-width:650px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:18px;
+    margin-top:34px;
+}
+
+.hero-image{
+    position:relative;
+    border-radius:28px;
+    overflow:hidden;
+    min-height:620px;
+    box-shadow:0 20px 50px rgba(0,0,0,.12);
+}
+
+.hero-image img{
+    height:100%;
+    object-fit:cover;
+}
+
+.quote-box{
+    position:absolute;
+    right:28px;
+    bottom:28px;
+    width:360px;
+    background:#fff;
+    border-radius:22px;
+    padding:28px;
+    box-shadow:0 12px 35px rgba(0,0,0,.1);
+}
+
+.quote-box h3{
+    font-size:28px;
+    line-height:1.5;
+    margin-bottom:12px;
+}
+
+.quote-box span{
+    color:#69758d;
+}
+
+.stats{
+    margin-top:26px;
+    background:#fff;
+    border-radius:22px;
+    border:1px solid #e6e8ef;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    overflow:hidden;
+}
+
+.stat{
+    padding:28px;
+    border-right:1px solid #edf0f5;
+}
+
+.stat:last-child{
+    border-right:none;
+}
+
+.stat h2{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.section{
+    margin-top:32px;
+    background:#fff;
+    border-radius:22px;
+    padding:34px;
+    border:1px solid #e6e8ef;
+}
+
+.section-title{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:26px;
+}
+
+.section-title h2{
+    font-size:42px;
+}
+
+.tabs{
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+}
+
+.tab{
+    padding:13px 22px;
+    border:1px solid #dce1ee;
+    border-radius:12px;
+    background:#fff;
+    font-weight:500;
+}
+
+.tab.active{
+    background:#002f82;
+    color:#fff;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:24px;
+}
+
+.card{
+    border:1px solid #e7e9f1;
+    border-radius:18px;
+    overflow:hidden;
+    background:#fff;
+    transition:.25s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 16px 30px rgba(0,0,0,.08);
+}
+
+.card-image{
+    height:220px;
+}
+
+.card-image img{
+    height:100%;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:22px;
+}
+
+.tag{
+    color:#e48918;
+    font-size:13px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.card h3{
+    font-size:24px;
+    margin-bottom:12px;
+}
+
+.card p{
+    color:#68758e;
+    line-height:1.8;
+}
+
+.events-grid{
+    display:grid;
+    grid-template-columns:380px 1fr;
+    gap:28px;
+}
+
+.event-list{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.event-item{
+    border:1px solid #e6e8ef;
+    border-radius:18px;
+    padding:20px;
+    display:flex;
+    gap:18px;
+}
+
+.event-date{
+    min-width:82px;
+    height:82px;
+    background:#f4f6fb;
+    border-radius:16px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    font-weight:700;
+}
+
+.calendar{
+    border:1px solid #e6e8ef;
+    border-radius:18px;
+    overflow:hidden;
+}
+
+.calendar-header{
+    padding:22px;
+    border-bottom:1px solid #e6e8ef;
+    display:flex;
+    justify-content:space-between;
+}
+
+.calendar-grid{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+}
+
+.day{
+    min-height:130px;
+    border-right:1px solid #edf0f5;
+    border-bottom:1px solid #edf0f5;
+    padding:10px;
+    font-size:14px;
+}
+
+.event-pill{
+    margin-top:10px;
+    padding:7px 10px;
+    border-radius:8px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.yellow{background:#fff1ca;}
+.green{background:#daf4d7;}
+.purple{background:#efd9ff;}
+.blue{background:#d9ebff;}
+
+.involve-grid{
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    gap:20px;
+}
+
+.involve{
+    text-align:center;
+    border:1px solid #e7eaf3;
+    border-radius:18px;
+    padding:30px 18px;
+}
+
+.involve h3{
+    margin-top:16px;
+    margin-bottom:10px;
+}
+
+.resources{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.resource{
+    border:1px solid #e7eaf3;
+    border-radius:18px;
+    padding:26px;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1.1fr 1fr;
+    gap:28px;
+}
+
+.about-left{
+    display:grid;
+    grid-template-columns:360px 1fr;
+    gap:24px;
+    align-items:center;
+}
+
+.about-image{
+    border-radius:18px;
+    overflow:hidden;
+    height:280px;
+}
+
+.about-image img{
+    height:100%;
+    object-fit:cover;
+}
+
+.cta{
+    background:#032a74;
+    color:#fff;
+    border-radius:22px;
+    padding:40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.cta h2{
+    font-size:48px;
+    margin-bottom:16px;
+}
+
+.cta p{
+    line-height:1.9;
+    color:#d8dff0;
+}
+
+.cta-buttons{
+    display:flex;
+    gap:16px;
+    margin-top:28px;
+}
+
+.footer{
+    margin-top:34px;
+    background:#03245f;
+    color:#fff;
+    padding:60px 0 30px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.3fr 1fr 1fr 1fr 1.2fr;
+    gap:34px;
+}
+
+.footer h4{
+    margin-bottom:18px;
+}
+
+.footer ul{
+    list-style:none;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    color:#cfd7ea;
+}
+
+.newsletter{
+    display:flex;
+    margin-top:16px;
+}
+
+.newsletter input{
+    flex:1;
+    padding:14px;
+    border:none;
+    border-radius:12px 0 0 12px;
+}
+
+.newsletter button{
+    border:none;
+    padding:0 22px;
+    background:#0f54d9;
+    color:#fff;
+    border-radius:0 12px 12px 0;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,.1);
+    margin-top:34px;
+    padding-top:24px;
+    display:flex;
+    justify-content:space-between;
+    color:#cdd5e8;
+}
+
+@media(max-width:1200px){
+    .cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .hero-grid,
+    .events-grid,
+    .about-grid,
+    .about-left{
+        grid-template-columns:1fr;
+    }
+
+    .resources{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .involve-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .footer-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+    .nav-links{
+        display:none;
+    }
+
+    .hero-left h1{
+        font-size:52px;
+    }
+
+    .cards,
+    .resources,
+    .involve-grid,
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .stats{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+    <div class="container wrap">
+        <div>✝ Uniting Catholic ministries in Southeast Pennsylvania for the salvation of souls.</div>
+
+        <div class="top-right">
+            <div>Leader Access</div>
+            <div>English ▾</div>
+        </div>
+    </div>
+</div>
+
+<nav class="navbar">
+    <div class="container nav-wrap">
+
+        <div class="logo">
+            <div class="logo-mark">✝</div>
+
+            <div class="logo-text">
+                <h2>THE UPPER ROOM</h2>
+                <span>MINISTRY HUB</span>
+            </div>
+        </div>
+
+        <div class="nav-links">
+            <a href="file:///Users/jayalakshmi/Downloads/preview%20(1).html#">Home</a>
+            <a href="file:///Users/jayalakshmi/Downloads/preview%20(1).html#">Ministries</a>
+            <a href="file:///Users/jayalakshmi/Downloads/preview%20(1).html#">Events</a>
+            <a href="file:///Users/jayalakshmi/Downloads/preview%20(1).html#">Resources</a>
+            <a href="file:///Users/jayalakshmi/Downloads/preview%20(1).html#">About</a>
+            <a href="file:///Users/jayalakshmi/Downloads/preview%20(1).html#">Get Involved</a>
+        </div>
+
+        <div class="nav-actions">
+            <button class="btn btn-outline">Sign In</button>
+            <button class="btn btn-primary">Sign Up</button>
+        </div>
+
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="container hero-grid">
+
+        <div class="hero-left">
+            <h1>Many Ministries.<br>One Mission.</h1>
+
+            <div class="script">For the salvation of souls.</div>
+
+            <p>
+                The Upper Room unites Catholic apostolates in Southeast Pennsylvania to foster charity,
+                collaboration, visibility, and shared resources.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Explore Ministries →</button>
+                <button class="btn btn-outline">View Upcoming Events</button>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="./Version 2_files/photo-1511818966892-d7d671e672a2" alt="Cathedral">
+
+            <div class="quote-box">
+                <h3>“As the Father has sent me, even so I send you.”</h3>
+                <span>— John 20:21</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="container">
+        <div class="stats">
+
+            <div class="stat">
+                <h2>20+</h2>
+                <p>Ministries</p>
+            </div>
+
+            <div class="stat">
+                <h2>200+</h2>
+                <p>Events / Year</p>
+            </div>
+
+            <div class="stat">
+                <h2>10K+</h2>
+                <p>Lives Impacted</p>
+            </div>
+
+            <div class="stat">
+                <h2>1</h2>
+                <p>Unified Mission</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="container section">
+
+    <div class="section-title">
+        <div>
+            <div style="font-size:13px;font-weight:700;color:#5f6c86;margin-bottom:8px;">MINISTRIES AT A GLANCE</div>
+            <h2>Catholic Ministries Working Together</h2>
+        </div>
+
+        <div style="font-weight:600;">View All Ministries →</div>
+    </div>
+
+    <div class="tabs">
+        <div class="tab active">All</div>
+        <div class="tab">Pro-Life</div>
+        <div class="tab">Youth</div>
+        <div class="tab">Family</div>
+        <div class="tab">Vocations</div>
+        <div class="tab">Faith Formation</div>
+        <div class="tab">Outreach</div>
+        <div class="tab">Young Adults</div>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="card-image">
+                <img src="./Version 2_files/photo-1516589178581-6cd7833ae3b2">
+            </div>
+
+            <div class="card-content">
+                <div class="tag">PRO-LIFE</div>
+                <h3>Guiding Star Pregnancy Center</h3>
+                <p>Supporting women and families facing unplanned pregnancies with love and hope.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-image">
+                <img src="./Version 2_files/photo-1529156069898-49953e39b3ac">
+            </div>
+
+            <div class="card-content">
+                <div class="tag">YOUTH</div>
+                <h3>Arise! Youth Ministry</h3>
+                <p>Leading teens into a deeper relationship with Christ through community and service.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-image">
+                <img src="./Version 2_files/photo-1511895426328-dc8714191300">
+            </div>
+
+            <div class="card-content">
+                <div class="tag">FAMILY</div>
+                <h3>Domestic Church Families</h3>
+                <p>Strengthening Catholic families through faith, formation, and fellowship.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-image">
+                <img src="./Version 2_files/photo-1504052434569-70ad5836ab65">
+            </div>
+
+            <div class="card-content">
+                <div class="tag">VOCATIONS</div>
+                <h3>Hearts on Fire Vocations</h3>
+                <p>Encouraging and equipping young men and women to discover God’s call.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-image">
+                <img src="./Version 2_files/photo-1514890547357-a9ee288728e0">
+            </div>
+
+            <div class="card-content">
+                <div class="tag">OUTREACH</div>
+                <h3>St. Clare Outreach</h3>
+                <p>Serving the poor and vulnerable in our communities with Christ’s love.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="container section">
+
+    <div class="events-grid">
+
+        <div>
+
+            <div class="section-title">
+                <h2>Upcoming Events</h2>
+            </div>
+
+            <div class="event-list">
+
+                <div class="event-item">
+                    <div class="event-date">
+                        <div>MAY</div>
+                        <div style="font-size:32px;">10</div>
+                    </div>
+
+                    <div>
+                        <div class="tag">PRO-LIFE</div>
+                        <h3>40 Days for Life Prayer Vigil</h3>
+                        <p>Philadelphia, PA • 9:00 AM</p>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <div class="event-date">
+                        <div>MAY</div>
+                        <div style="font-size:32px;">12</div>
+                    </div>
+
+                    <div>
+                        <div class="tag">YOUTH</div>
+                        <h3>High School Mission Night</h3>
+                        <p>Norristown, PA • 7:00 PM</p>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <div class="event-date">
+                        <div>MAY</div>
+                        <div style="font-size:32px;">16</div>
+                    </div>
+
+                    <div>
+                        <div class="tag">FAMILY</div>
+                        <h3>Family Rosary Evening</h3>
+                        <p>Ambler, PA • 6:30 PM</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="calendar">
+
+            <div class="calendar-header">
+                <h2>May 2026</h2>
+                <div>Month • Week • List</div>
+            </div>
+
+            <div class="calendar-grid">
+
+                <div class="day">SUN</div>
+                <div class="day">MON</div>
+                <div class="day">TUE</div>
+                <div class="day">WED</div>
+                <div class="day">THU</div>
+                <div class="day">FRI</div>
+                <div class="day">SAT</div>
+
+                <div class="day"></div>
+                <div class="day"></div>
+                <div class="day"></div>
+                <div class="day"></div>
+                <div class="day"></div>
+
+                <div class="day">
+                    1
+                    <div class="event-pill yellow">First Friday Adoration</div>
+                </div>
+
+                <div class="day">2</div>
+
+                <div class="day">3</div>
+                <div class="day">4</div>
+                <div class="day">5</div>
+
+                <div class="day">
+                    6
+                    <div class="event-pill purple">Family Rosary Evening</div>
+                </div>
+
+                <div class="day">7</div>
+                <div class="day">8</div>
+                <div class="day">9</div>
+
+                <div class="day">
+                    10
+                    <div class="event-pill yellow">40 Days Prayer Vigil</div>
+                </div>
+
+                <div class="day">11</div>
+
+                <div class="day">
+                    12
+                    <div class="event-pill green">High School Mission Night</div>
+                </div>
+
+                <div class="day">13</div>
+                <div class="day">14</div>
+                <div class="day">15</div>
+
+                <div class="day">
+                    16
+                    <div class="event-pill purple">Marriage Enrichment Day</div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="container section">
+
+    <div class="section-title">
+        <h2>How Would You Like To Get Involved?</h2>
+    </div>
+
+    <div class="involve-grid">
+
+        <div class="involve">
+            <h3>Attend Events</h3>
+            <p>Discover retreats, talks, and celebrations.</p>
+        </div>
+
+        <div class="involve">
+            <h3>Find a Ministry</h3>
+            <p>Connect with ministries near you.</p>
+        </div>
+
+        <div class="involve">
+            <h3>Volunteer</h3>
+            <p>Offer your time and talents in service.</p>
+        </div>
+
+        <div class="involve">
+            <h3>Support the Mission</h3>
+            <p>Help build a culture of life and faith.</p>
+        </div>
+
+        <div class="involve">
+            <h3>Leader Access</h3>
+            <p>Tools, resources and directory for leaders.</p>
+        </div>
+
+        <div class="involve">
+            <h3>Stay Connected</h3>
+            <p>Get updates on events and ministry news.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container section">
+
+    <div class="section-title">
+        <h2>Grow In Faith. Serve In Love.</h2>
+    </div>
+
+    <div class="resources">
+
+        <div class="resource">
+            <h3>Resource Center</h3>
+            <p>Documents, templates and guides.</p>
+        </div>
+
+        <div class="resource">
+            <h3>Spiritual Resources</h3>
+            <p>Prayers, devotions and formation materials.</p>
+        </div>
+
+        <div class="resource">
+            <h3>Blog &amp; News</h3>
+            <p>Latest updates, stories and insights.</p>
+        </div>
+
+        <div class="resource">
+            <h3>Tools &amp; Guides</h3>
+            <p>Practical tools and ministry guidelines.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container section">
+
+    <div class="about-grid">
+
+        <div class="about-left">
+
+            <div class="about-image">
+                <img src="./Version 2_files/photo-1514890547357-a9ee288728e0">
+            </div>
+
+            <div>
+                <div style="font-size:13px;font-weight:700;color:#5f6c86;margin-bottom:8px;">ABOUT THE UPPER ROOM</div>
+
+                <h2 style="font-size:48px;margin-bottom:18px;">One Mission. Many Gifts.</h2>
+
+                <p style="line-height:1.9;color:#68758e;">
+                    Inspired by the Holy Spirit, we unite Catholic apostolates across Southeast Pennsylvania
+                    to witness to the Gospel, serve our neighbors, and build a culture of life, faith, and love.
+                </p>
+
+                <div style="margin-top:20px;font-weight:600;">Learn Our Story →</div>
+            </div>
+
+        </div>
+
+        <div class="cta">
+            <h2>Be Part of the Mission</h2>
+
+            <p>
+                Whether you are called to serve, volunteer, or give—there is a place for you in the Upper Room community.
+            </p>
+
+            <div class="cta-buttons">
+                <button class="btn" style="background:#f39b22;color:#fff;">Get Involved</button>
+                <button class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.2);">Support the Mission</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <h2 style="margin-bottom:18px;">THE UPPER ROOM</h2>
+
+                <p style="line-height:1.9;color:#d2d9eb;">
+                    Uniting Catholic ministries in Southeast Pennsylvania for the salvation of souls.
+                </p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+
+                <ul>
+                    <li>Home</li>
+                    <li>Ministries</li>
+                    <li>Events</li>
+                    <li>Resources</li>
+                    <li>About Us</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>For Ministry Leaders</h4>
+
+                <ul>
+                    <li>Leader Access</li>
+                    <li>Shared Documents</li>
+                    <li>Calendar Guidelines</li>
+                    <li>Contact Admin</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Resources</h4>
+
+                <ul>
+                    <li>Spiritual Guidelines</li>
+                    <li>Prayers</li>
+                    <li>Blog</li>
+                    <li>FAQs</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Stay Connected</h4>
+
+                <p style="color:#d0d8ea;">
+                    Subscribe to receive updates on events, resources, and ministry news.
+                </p>
+
+                <div class="newsletter">
+                    <input type="email" placeholder="Enter your email">
+                    <button>→</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div>© 2026 The Upper Room Initiative. All rights reserved.</div>
+
+            <div>Privacy Policy &nbsp;&nbsp; | &nbsp;&nbsp; Terms of Use</div>
+        </div>
+
+    </div>
+
+</footer>
+
+
+</body></html>
